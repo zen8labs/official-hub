@@ -1,15 +1,15 @@
-# Nexo Official Hub 🚀
+# Lunex Official Hub 🚀
 
-This is the official repository containing resources (Agents, MCP Servers, and Prompt Templates) for the Nexo application. The Nexo app utilizes this repository as a "Resource Store," allowing users to discover and install enhancements with a single click.
+This is the official repository containing resources (Agents, MCP Servers, and Prompt Templates) for the Lunex application. The Lunex app utilizes this repository as a "Resource Store," allowing users to discover and install enhancements with a single click.
 
-## 📥 Integration with Nexo App
+## 📥 Integration with Lunex App
 
 To integrate this repository into the application, developers should follow these technical implementation steps:
 
 ### 1. Fetching the Registry
 
 The application should fetch the `index.json` file from the main branch using the GitHub Raw URL:
-`https://raw.githubusercontent.com/Nexo-Agent/official-hub/main/index.json`
+`https://raw.githubusercontent.com/zen8labs/official-hub/main/index.json`
 
 ### 2. Installing Agents (Git Install)
 
@@ -44,7 +44,7 @@ Prompt templates are now stored as Markdown (`.md`) files for better readability
 3. **Variable Identification**:
    - Identify placeholders formatted as `{{variable_name}}` within the prompt section.
 4. **UI Generation**:
-   - For each detected `{{variable_name}}`, generate an input field in the Nexo UI.
+   - For each detected `{{variable_name}}`, generate an input field in the Lunex UI.
    - You can use the variable name to create a user-friendly label (e.g., `tech_stack` -> `Tech Stack`).
 5. **Execution**:
    - Once the user fills the form, replace all `{{variable_name}}` placeholders with the provided values.
@@ -57,9 +57,9 @@ Prompt templates are now stored as Markdown (`.md`) files for better readability
 ├── index.json            # Central registry (Resource Map)
 ├── assets/               # Icons and visual assets
 ├── agents/               # Source code for AI Agents (Each folder is an MCP Server)
-│   ├── nexo-qa/          # E2E Testing Agent
-│   ├── nexo-builder/     # Full-stack Development Agent
-│   └── nexo-ops/         # DevOps & Operations Agent
+│   ├── lunex-qa/         # E2E Testing Agent
+│   ├── lunex-builder/    # Full-stack Development Agent
+│   └── lunex-ops/        # DevOps & Operations Agent
 ├── prompts/              # Curated prompt templates in Markdown format (.md)
 └── README.md             # This documentation
 ```
@@ -75,4 +75,4 @@ We welcome community contributions via Pull Requests:
 
 ---
 
-**Nexo Team** - _Empowering AI Agents._
+**Zen8Labs Team** - _Empowering AI Agents._
